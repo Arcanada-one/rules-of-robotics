@@ -275,6 +275,10 @@ These laws imply the need for:
 
 ---
 
+## About
+
+Rules of Robotics is a project of the Laboratory of Autonomous Systems and Technologies (LAST), Arcanada: <https://arcanada.ai/en/>. Contact: mail@arcanada.ai.
+
 ## License
 
 This work is released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — you are free to share and adapt it for any purpose, with attribution.
